@@ -68,6 +68,12 @@
   </content_rating>
 
   <releases>
+      <release version="1.6.3" date="2026-12-14">
+          <description>
+              <p>Fixed an issue with the title header button decorations</p>
+              <p>Avalonia has been updated to 12.2.1</p>
+          </description>
+      </release>
     <release version="1.6.2" date="2026-11-17">
       <description>
         <p>The Flatpak has a new app ID, com.legendsofequestria.Launcher, and a proper store listing.</p>

@@ -18,6 +18,7 @@
         WindowStartupLocation="CenterScreen"
         ExtendClientAreaToDecorationsHint="True"
         ExtendClientAreaTitleBarHeightHint="-1"
+        WindowDrawnDecorations.TitleBarDecorations="MinimizeButton, MaximizeButton, CloseButton"
         FontFamily="Segoe UI, SF Pro Display, Arial, sans-serif">
 
     <Window.Styles>
